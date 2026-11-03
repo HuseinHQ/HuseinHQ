@@ -2,14 +2,14 @@
 
 My name is Muhammad Husein Al Hakim
 
-- 🔭 I’m currently studying on UPN Veteran Jawa Timur
-- 🌱 I’m currently interested on Software Developement
-- 👯 I’m looking to collaborate on Github
-- 🤔 I’m looking for help with My project
+- 🔭 I’m currently building modern web and mobile applications
+- 🌱 I’m currently focused on Front-End & Mobile Development
+- 👯 I’m looking to collaborate on GitHub
+- 🤔 I’m looking for help with my projects
 - 💬 Ask me about everything you want to know
 - 📫 How to reach me: Discord _zense
 - 😄 Pronouns: Husein
-- ⚡ Fun fact: I'm 23 years old
+- ⚡ Fun fact: I'm 24 years old
 
 <p align="left">
 <a href="https://github.com/huseinhq">
