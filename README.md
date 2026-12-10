@@ -19,11 +19,11 @@ My name is Muhammad Husein Al Hakim
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C518%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C522%20hrs%2037%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-220%20hrs%2011%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-223%20hrs%2030%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-9-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -40,8 +40,8 @@ My name is Muhammad Husein Al Hakim
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                672 commits         ██████░░░░░░░░░░░░░░░░░░░   23.62 % 
-🌆 Daytime                1687 commits        ███████████████░░░░░░░░░░   59.30 % 
+🌞 Morning                670 commits         ██████░░░░░░░░░░░░░░░░░░░   23.55 % 
+🌆 Daytime                1689 commits        ███████████████░░░░░░░░░░   59.37 % 
 🌃 Evening                353 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
 🌙 Night                  133 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
 ```
@@ -51,8 +51,8 @@ My name is Muhammad Husein Al Hakim
 Monday                   447 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
 Tuesday                  655 commits         ██████░░░░░░░░░░░░░░░░░░░   23.02 % 
 Wednesday                507 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.82 % 
-Thursday                 559 commits         █████░░░░░░░░░░░░░░░░░░░░   19.65 % 
-Friday                   411 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.45 % 
+Thursday                 558 commits         █████░░░░░░░░░░░░░░░░░░░░   19.61 % 
+Friday                   412 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.48 % 
 Saturday                 81 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
 Sunday                   185 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
 ```
@@ -64,50 +64,51 @@ Sunday                   185 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               14 hrs 55 mins      ███████████████████████░░   90.52 % 
-JSON                     57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
-Python                   12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
-Markdown                 11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
-Other                    6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+TypeScript               17 hrs 14 mins      ██████████████████████░░░   87.70 % 
+JSON                     58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
+Python                   49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
+Other                    14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Markdown                 12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 44 mins       █████████████░░░░░░░░░░░░   53.03 % 
-VS Code                  7 hrs 44 mins       ████████████░░░░░░░░░░░░░   46.96 % 
+Claude Code              10 hrs 57 mins      ██████████████░░░░░░░░░░░   55.78 % 
+VS Code                  8 hrs 41 mins       ███████████░░░░░░░░░░░░░░   44.22 % 
 Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-savart-hub-new           10 hrs 59 mins      █████████████████░░░░░░░░   66.71 % 
-webapp                   3 hrs 42 mins       ██████░░░░░░░░░░░░░░░░░░░   22.53 % 
-savart-apps              50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 % 
-savart-utility-frontend  29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
-savartmotors             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
+savart-hub-new           10 hrs 59 mins      ██████████████░░░░░░░░░░░   55.93 % 
+webapp                   6 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   30.81 % 
+savart-apps              50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
+skripsi-deteksi-penyakit-49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
+savart-utility-frontend  29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
 
 💻 Operating System: 
-Mac                      16 hrs 29 mins      █████████████████████████   100.00 % 
+Mac                      18 hrs 49 mins      ████████████████████████░   95.77 % 
+WSL                      49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 3 mins (67.12%)
+⏱ AI Coding Time: 13 hrs 27 mins (68.43%)
 
-✍️ 27,763 lines written by AI, 60 lines written by hand (99.78% AI-written)
+✍️ 30,476 lines written by AI, 62 lines written by hand (99.8% AI-written)
 
-🔤 5,225,376 Input Tokens, 1,180,576 Output Tokens
+🔤 6,159,311 Input Tokens, 1,421,826 Output Tokens
 
-💵 $86.21 Estimated AI Cost This Week
+💵 $105.79 Estimated AI Cost This Week
 
-🧠 17 AI Sessions, 139 AI Prompts
+🧠 18 AI Sessions, 165 AI Prompts
 
-Opus                     28,647 lines        █████████████████████████   99.53 % 
-Sonnet                   131 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Opus                     31,599 lines        █████████████████████████   99.58 % 
+Sonnet                   131 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
 Hermes-Agent             3 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.78% of written lines came from AI
-📄 Detailed Prompter — average 1,151 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.26% of changed lines were hand-edited
+🤖 AI-Driven — 99.8% of written lines came from AI
+📄 Detailed Prompter — average 1,338 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 0.25% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -127,5 +128,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/HuseinHQ/HuseinHQ/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 02:21:37 UTC
+ Last Updated on 10/12/2026 06:37:17 UTC
 <!--END_SECTION:waka-->
