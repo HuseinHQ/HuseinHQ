@@ -19,11 +19,11 @@ My name is Muhammad Husein Al Hakim
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C535%20hrs%2017%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C535%20hrs%2041%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-233%20hrs%2039%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-234%20hrs%205%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-12-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-11-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -64,50 +64,52 @@ Sunday                   185 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               19 hrs 49 mins      ███████████████████████░░   90.75 % 
-Python                   49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
-Other                    33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
-Bash                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
-Text                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+TypeScript               19 hrs 46 mins      ██████████████████████░░░   88.42 % 
+Python                   59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+Other                    42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
+Markdown                 19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+Bash                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
 
 🔥 Editors: 
-Claude Code              13 hrs 57 mins      ████████████████░░░░░░░░░   63.92 % 
-VS Code                  7 hrs 52 mins       █████████░░░░░░░░░░░░░░░░   36.08 % 
-Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Claude Code              14 hrs 21 mins      ████████████████░░░░░░░░░   64.21 % 
+VS Code                  7 hrs 56 mins       █████████░░░░░░░░░░░░░░░░   35.55 % 
+Hermes Agent             3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 🐱‍💻 Projects: 
-savart-hub-new           12 hrs 9 mins       ██████████████░░░░░░░░░░░   55.69 % 
-webapp                   8 hrs 9 mins        █████████░░░░░░░░░░░░░░░░   37.32 % 
-skripsi-deteksi-penyakit-51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
-savart-apps              24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
-savartmotors             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+savart-hub-new           12 hrs 9 mins       ██████████████░░░░░░░░░░░   54.37 % 
+webapp                   8 hrs 6 mins        █████████░░░░░░░░░░░░░░░░   36.26 % 
+skripsi-deteksi-penyakit-1 hr 16 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+savart-apps              24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+savartmotors             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
 
 💻 Operating System: 
-Mac                      20 hrs 59 mins      ████████████████████████░   96.10 % 
-WSL                      51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
+Mac                      20 hrs 54 mins      ███████████████████████░░   93.51 % 
+WSL                      1 hr 16 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+Windows                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 51 mins (77.22%)
+⏱ AI Coding Time: 17 hrs 26 mins (78.03%)
 
 ✍️ 52,670 lines written by AI, 445 lines written by hand (99.16% AI-written)
 
-🔤 6,884,264 Input Tokens, 1,986,279 Output Tokens
+🔤 7,316,115 Input Tokens, 2,014,575 Output Tokens
 
-💵 $146.00 Estimated AI Cost This Week
+💵 $147.87 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 179 AI Prompts
+🧠 31 AI Sessions, 199 AI Prompts
 
-Opus                     53,621 lines        █████████████████████████   99.87 % 
+Opus                     53,625 lines        █████████████████████████   99.87 % 
 Sonnet                   67 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 Hermes-Agent             3 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.16% of written lines came from AI
-📚 Verbose Prompter — average 1,893 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
+📚 Verbose Prompter — average 1,912 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.84% of changed lines were hand-edited
 ```
 
@@ -128,5 +130,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/HuseinHQ/HuseinHQ/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 06:48:28 UTC
+ Last Updated on 14/12/2026 06:59:47 UTC
 <!--END_SECTION:waka-->
