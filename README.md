@@ -19,9 +19,9 @@ My name is Muhammad Husein Al Hakim
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C541%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C543%20hrs%2017%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-237%20hrs%203%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-237%20hrs%2058%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-11-blue?style=flat)
 
@@ -40,21 +40,21 @@ My name is Muhammad Husein Al Hakim
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                669 commits         ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
-🌆 Daytime                1691 commits        ███████████████░░░░░░░░░░   59.44 % 
-🌃 Evening                352 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+🌞 Morning                672 commits         ██████░░░░░░░░░░░░░░░░░░░   23.57 % 
+🌆 Daytime                1693 commits        ███████████████░░░░░░░░░░   59.38 % 
+🌃 Evening                353 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
 🌙 Night                  133 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   447 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
-Tuesday                  655 commits         ██████░░░░░░░░░░░░░░░░░░░   23.02 % 
-Wednesday                507 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.82 % 
-Thursday                 561 commits         █████░░░░░░░░░░░░░░░░░░░░   19.72 % 
-Friday                   413 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
-Saturday                 80 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
-Sunday                   182 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
+Monday                   447 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.68 % 
+Tuesday                  655 commits         ██████░░░░░░░░░░░░░░░░░░░   22.97 % 
+Wednesday                507 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
+Thursday                 562 commits         █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
+Friday                   414 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
+Saturday                 81 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
+Sunday                   185 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
 ```
 
 
@@ -64,52 +64,52 @@ Sunday                   182 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               7 hrs 52 mins       ████████████████░░░░░░░░░   63.30 % 
-Bash                     1 hr 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.14 % 
-Markdown                 1 hr 16 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
-Python                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
-JSON                     28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
+TypeScript               3 hrs               █████████░░░░░░░░░░░░░░░░   37.05 % 
+Bash                     2 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   25.71 % 
+Markdown                 1 hr 14 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
+JSON                     1 hr 2 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
+Python                   36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
 
 🔥 Editors: 
-Claude Code              7 hrs 21 mins       ███████████████░░░░░░░░░░   59.16 % 
-VS Code                  5 hrs 2 mins        ██████████░░░░░░░░░░░░░░░   40.53 % 
-Hermes Agent             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+VS Code                  4 hrs 30 mins       ██████████████░░░░░░░░░░░   55.56 % 
+Claude Code              3 hrs 36 mins       ███████████░░░░░░░░░░░░░░   44.42 % 
+Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🐱‍💻 Projects: 
-savart-hub-new           5 hrs 32 mins       ███████████░░░░░░░░░░░░░░   44.61 % 
-webapp                   3 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   25.61 % 
-skin-disease-webapp      2 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   18.60 % 
-skripsi-deteksi-penyakit-28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
-savart-team              26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+skin-disease-webapp      2 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   28.50 % 
+savart-hub-new           1 hr 56 mins        ██████░░░░░░░░░░░░░░░░░░░   23.95 % 
+webapp                   1 hr 49 mins        ██████░░░░░░░░░░░░░░░░░░░   22.39 % 
+skripsi-deteksi-penyakit-28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+savart-team              26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
 
 💻 Operating System: 
-Mac                      9 hrs 11 mins       ██████████████████░░░░░░░   73.91 % 
-WSL                      3 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   25.35 % 
-Windows                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+Mac                      4 hrs 55 mins       ███████████████░░░░░░░░░░   60.74 % 
+WSL                      3 hrs 9 mins        ██████████░░░░░░░░░░░░░░░   38.84 % 
+Windows                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 33 mins (68.84%)
+⏱ AI Coding Time: 4 hrs 20 mins (53.4%)
 
-✍️ 23,017 lines written by AI, 168 lines written by hand (99.28% AI-written)
+✍️ 3,508 lines written by AI, 35 lines written by hand (99.01% AI-written)
 
-🔤 3,491,569 Input Tokens, 870,222 Output Tokens
+🔤 1,567,913 Input Tokens, 326,563 Output Tokens
 
-💵 $65.13 Estimated AI Cost This Week
+💵 $22.35 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 83 AI Prompts
+🧠 11 AI Sessions, 48 AI Prompts
 
-Opus                     23,114 lines        █████████████████████████   99.71 % 
-Sonnet                   67 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+Opus                     3,610 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.28% of written lines came from AI
-📚 Verbose Prompter — average 2,056 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.77% of changed lines were hand-edited
+🤖 AI-Driven — 99.01% of written lines came from AI
+📚 Verbose Prompter — average 1,941 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 1.2% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -129,5 +129,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/HuseinHQ/HuseinHQ/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 21:02:15 UTC
+ Last Updated on 18/12/2026 21:00:39 UTC
 <!--END_SECTION:waka-->
