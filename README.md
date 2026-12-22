@@ -64,34 +64,34 @@ Sunday                   186 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               4 hrs 41 mins       ████████████░░░░░░░░░░░░░   46.25 % 
-Bash                     2 hrs 36 mins       ██████░░░░░░░░░░░░░░░░░░░   25.66 % 
-JSON                     1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
-Markdown                 1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
-Python                   26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+TypeScript               4 hrs 36 mins       █████████████░░░░░░░░░░░░   53.02 % 
+Bash                     1 hr 14 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.33 % 
+JSON                     1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
+Markdown                 1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
+Python                   26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 10 mins       ███████████████░░░░░░░░░░   61.02 % 
-Claude Code              3 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   38.98 % 
+VS Code                  4 hrs 45 mins       ██████████████░░░░░░░░░░░   54.62 % 
+Claude Code              3 hrs 56 mins       ███████████░░░░░░░░░░░░░░   45.38 % 
 
 🐱‍💻 Projects: 
-skin-disease-webapp      3 hrs 43 mins       █████████░░░░░░░░░░░░░░░░   36.84 % 
-savart-hub-new           2 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   28.63 % 
-webapp                   1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.44 % 
-savart-team              26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
-savart-apps              25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
+skin-disease-webapp      3 hrs 43 mins       ███████████░░░░░░░░░░░░░░   42.89 % 
+savart-hub-new           2 hrs 33 mins       ███████░░░░░░░░░░░░░░░░░░   29.37 % 
+webapp                   41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
+savart-apps              25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
+web-deteksi-penyakit-kuli21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
 
 💻 Operating System: 
-Mac                      5 hrs 59 mins       ███████████████░░░░░░░░░░   59.11 % 
-WSL                      4 hrs 8 mins        ██████████░░░░░░░░░░░░░░░   40.89 % 
+Mac                      4 hrs 33 mins       █████████████░░░░░░░░░░░░   52.40 % 
+WSL                      4 hrs 8 mins        ████████████░░░░░░░░░░░░░   47.60 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 7 mins (50.57%)
+⏱ AI Coding Time: 5 hrs 7 mins (58.87%)
 
-✍️ 3,536 lines written by AI, 80 lines written by hand (97.79% AI-written)
+✍️ 3,536 lines written by AI, 63 lines written by hand (98.25% AI-written)
 
 🔤 1,550,774 Input Tokens, 358,627 Output Tokens
 
@@ -103,10 +103,10 @@ Opus                     3,634 lines         ███████████�
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.79% of written lines came from AI
+🤖 AI-Driven — 98.25% of written lines came from AI
 📚 Verbose Prompter — average 1,701 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 2.63% of changed lines were hand-edited
+🚀 High AI Trust — 2.07% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -126,5 +126,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/HuseinHQ/HuseinHQ/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 23:31:59 UTC
+ Last Updated on 22/12/2026 21:53:30 UTC
 <!--END_SECTION:waka-->
