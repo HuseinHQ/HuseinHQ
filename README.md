@@ -64,49 +64,49 @@ Sunday                   186 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               4 hrs 14 mins       ███████████████░░░░░░░░░░   60.11 % 
-Bash                     1 hr 34 mins        ██████░░░░░░░░░░░░░░░░░░░   22.27 % 
-JSON                     1 hr 3 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.98 % 
-Other                    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
-SQL                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+TypeScript               3 hrs 57 mins       ████████████████░░░░░░░░░   64.76 % 
+Bash                     1 hr 4 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
+JSON                     54 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
+Other                    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+SQL                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 29 mins       ████████████████░░░░░░░░░   63.49 % 
-Claude Code              2 hrs 34 mins       █████████░░░░░░░░░░░░░░░░   36.51 % 
+VS Code                  3 hrs 44 mins       ███████████████░░░░░░░░░░   61.16 % 
+Claude Code              2 hrs 22 mins       ██████████░░░░░░░░░░░░░░░   38.84 % 
 
 🐱‍💻 Projects: 
-savart-hub-new           3 hrs 32 mins       █████████████░░░░░░░░░░░░   50.10 % 
-skin-disease-webapp      1 hr 25 mins        █████░░░░░░░░░░░░░░░░░░░░   20.08 % 
-webapp                   41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.83 % 
-savart-apps              25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
-savart-mobile-content    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
+savart-hub-new           2 hrs 56 mins       ████████████░░░░░░░░░░░░░   48.07 % 
+skin-disease-webapp      1 hr 25 mins        ██████░░░░░░░░░░░░░░░░░░░   23.18 % 
+savart-apps              25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
+webapp                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
+savart-mobile-content    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
 
 💻 Operating System: 
-Mac                      5 hrs 38 mins       ████████████████████░░░░░   79.92 % 
-WSL                      1 hr 25 mins        █████░░░░░░░░░░░░░░░░░░░░   20.08 % 
+Mac                      4 hrs 42 mins       ███████████████████░░░░░░   76.82 % 
+WSL                      1 hr 25 mins        ██████░░░░░░░░░░░░░░░░░░░   23.18 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 17 mins (46.56%)
+⏱ AI Coding Time: 3 hrs 1 min (49.38%)
 
-✍️ 1,702 lines written by AI, 58 lines written by hand (96.7% AI-written)
+✍️ 1,631 lines written by AI, 52 lines written by hand (96.91% AI-written)
 
-🔤 1,317,480 Input Tokens, 236,582 Output Tokens
+🔤 1,261,833 Input Tokens, 225,616 Output Tokens
 
-💵 $20.33 Estimated AI Cost This Week
+💵 $19.58 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 50 AI Prompts
+🧠 7 AI Sessions, 44 AI Prompts
 
-Opus                     1,788 lines         █████████████████████████   100.00 % 
+Opus                     1,717 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.7% of written lines came from AI
-📄 Detailed Prompter — average 1,463 characters per prompt
+🤖 AI-Driven — 96.91% of written lines came from AI
+📄 Detailed Prompter — average 1,288 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 3.92% of changed lines were hand-edited
+🚀 High AI Trust — 3.59% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -126,5 +126,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/HuseinHQ/HuseinHQ/main/assets/bar_graph.png)
 
 
- Last Updated on 23/12/2026 21:54:00 UTC
+ Last Updated on 24/12/2026 21:55:12 UTC
 <!--END_SECTION:waka-->
