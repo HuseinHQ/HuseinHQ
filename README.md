@@ -23,7 +23,7 @@ My name is Muhammad Husein Al Hakim
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-240%20hrs%204%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -64,49 +64,48 @@ Sunday                   186 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               3 hrs 57 mins       ████████████████░░░░░░░░░   64.76 % 
-Bash                     1 hr 4 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
-JSON                     54 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
-Other                    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
-SQL                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+TypeScript               2 hrs 46 mins       █████████████████░░░░░░░░   68.81 % 
+Bash                     44 mins             █████░░░░░░░░░░░░░░░░░░░░   18.49 % 
+JSON                     20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
+Other                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+SQL                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 44 mins       ███████████████░░░░░░░░░░   61.16 % 
-Claude Code              2 hrs 22 mins       ██████████░░░░░░░░░░░░░░░   38.84 % 
+VS Code                  2 hrs 32 mins       ████████████████░░░░░░░░░   62.74 % 
+Claude Code              1 hr 30 mins        █████████░░░░░░░░░░░░░░░░   37.26 % 
 
 🐱‍💻 Projects: 
-savart-hub-new           2 hrs 56 mins       ████████████░░░░░░░░░░░░░   48.07 % 
-skin-disease-webapp      1 hr 25 mins        ██████░░░░░░░░░░░░░░░░░░░   23.18 % 
-savart-apps              25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
-webapp                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
-savart-mobile-content    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
+savart-hub-new           1 hr 50 mins        ███████████░░░░░░░░░░░░░░   45.56 % 
+skin-disease-webapp      1 hr 25 mins        █████████░░░░░░░░░░░░░░░░   35.13 % 
+savart-mobile-content    17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+cloud-storage            14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
+webapp                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
 
 💻 Operating System: 
-Mac                      4 hrs 42 mins       ███████████████████░░░░░░   76.82 % 
-WSL                      1 hr 25 mins        ██████░░░░░░░░░░░░░░░░░░░   23.18 % 
+Mac                      2 hrs 37 mins       ████████████████░░░░░░░░░   64.87 % 
+WSL                      1 hr 25 mins        █████████░░░░░░░░░░░░░░░░   35.13 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 1 min (49.38%)
+⏱ AI Coding Time: 2 hrs 6 mins (52.28%)
 
-✍️ 1,631 lines written by AI, 52 lines written by hand (96.91% AI-written)
+✍️ 341 lines written by AI, 50 lines written by hand (87.21% AI-written)
 
-🔤 1,261,833 Input Tokens, 225,616 Output Tokens
+🔤 661,747 Input Tokens, 114,474 Output Tokens
 
-💵 $19.58 Estimated AI Cost This Week
+💵 $10.72 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 44 AI Prompts
+🧠 5 AI Sessions, 28 AI Prompts
 
-Opus                     1,717 lines         █████████████████████████   100.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     341 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.91% of written lines came from AI
-📄 Detailed Prompter — average 1,288 characters per prompt
+🤖 AI-Driven — 87.21% of written lines came from AI
+📄 Detailed Prompter — average 745 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 3.59% of changed lines were hand-edited
+🚀 High AI Trust — 15.17% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -126,5 +125,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/HuseinHQ/HuseinHQ/main/assets/bar_graph.png)
 
 
- Last Updated on 24/12/2026 21:55:12 UTC
+ Last Updated on 25/12/2026 21:54:19 UTC
 <!--END_SECTION:waka-->
