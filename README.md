@@ -64,47 +64,42 @@ Sunday                   186 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               1 hr 43 mins        ████████████████░░░░░░░░░   65.69 % 
-Bash                     33 mins             █████░░░░░░░░░░░░░░░░░░░░   21.14 % 
-JSON                     20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
-Git                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
-SCSS                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+TypeScript               35 mins             ███████████████░░░░░░░░░░   61.65 % 
+Bash                     11 mins             █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
+JSON                     10 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.77 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 8 mins        ████████████████████░░░░░   81.91 % 
-Claude Code              28 mins             █████░░░░░░░░░░░░░░░░░░░░   18.09 % 
+VS Code                  41 mins             ██████████████████░░░░░░░   73.12 % 
+Claude Code              15 mins             ███████░░░░░░░░░░░░░░░░░░   26.88 % 
 
 🐱‍💻 Projects: 
-savart-hub-new           1 hr 50 mins        ██████████████████░░░░░░░   70.22 % 
-savart-mobile-content    17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.89 % 
-cloud-storage            14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
-webapp                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
-savart-team              6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+savart-hub-new           50 mins             ██████████████████████░░░   89.17 % 
+savart-team              6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
 
 💻 Operating System: 
-Mac                      2 hrs 37 mins       █████████████████████████   100.00 % 
+Mac                      56 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 42 mins (26.84%)
+⏱ AI Coding Time: 22 mins (38.8%)
 
-✍️ 31 lines written by AI, 50 lines written by hand (38.27% AI-written)
+✍️ 13 lines written by AI, 5 lines written by hand (72.22% AI-written)
 
-🔤 371,815 Input Tokens, 27,176 Output Tokens
+🔤 82,658 Input Tokens, 14,440 Output Tokens
 
-💵 $2.99 Estimated AI Cost This Week
+💵 $1.03 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 14 AI Prompts
+🧠 1 AI Sessions, 7 AI Prompts
 
-Opus                     31 lines            █████████████████████████   100.00 % 
+Opus                     13 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 38.27% of written lines came from AI
-📝 Concise Prompter — average 464 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 66.3% of changed lines were hand-edited
+🤖 AI-Driven — 72.22% of written lines came from AI
+📄 Detailed Prompter — average 542 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 35.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -124,5 +119,5 @@ Astro                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/HuseinHQ/HuseinHQ/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 21:19:43 UTC
+ Last Updated on 29/12/2026 00:55:42 UTC
 <!--END_SECTION:waka-->
